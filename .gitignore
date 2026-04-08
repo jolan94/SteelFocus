@@ -1,0 +1,36 @@
+# Xcode build artifacts
+build/
+*.xcworkspace/
+*.xcuserstate
+xcuserdata/
+DerivedData/
+
+# macOS Finder files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# DMGs (too large for git — distribute via GitHub Releases)
+*.dmg
+rw.*.dmg
+
+# CocoaPods (not used, but just in case)
+Pods/
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Xcode generated files (we use XcodeGen)
+*.xcodeproj/project.xcworkspace/
+*.xcodeproj/xcuserdata/
+
+# Temp / scratch
+*.tmp
+*.log
+
+# Secrets (never commit credentials)
+*.p12
+*.cer
+*.mobileprovision
+GoogleService-Info.plist

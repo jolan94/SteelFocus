@@ -1,0 +1,392 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		10AEF3DBEA51941BAD975E4B /* BlockList.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3427B0DA6E250744EA7D740 /* BlockList.swift */; };
+		2777ECF5E28A30CBCC5A50E1 /* LoginItemManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F1E73E9A49EC2B8FB5C8455 /* LoginItemManager.swift */; };
+		360796C9DCF17D342F0E7B34 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE42FA4623A473BF423A2E2B /* OnboardingView.swift */; };
+		365FCD8DA43DAAC6499D6BDC /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 526F57089838B5F1AC6227B7 /* Assets.xcassets */; };
+		53BB48CBC83170148FF1575C /* MenuBarPopoverView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A28EF05FDDF1DABE07B2503D /* MenuBarPopoverView.swift */; };
+		56AF4920F72A3F7488F57CE1 /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27D8FA3F057774AFCE5965A8 /* AppSettings.swift */; };
+		A2A5470D93D25E5D41EB5DDA /* SteelFocusApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1E0D13536CF4671768D29CB /* SteelFocusApp.swift */; };
+		A4F7A61E61DB80234D010D4E /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB7763A9D46CC4A1743208E0 /* SettingsView.swift */; };
+		BCD3C7828A1CF44EACBAAA6D /* BlockEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BBF10F8080FEEB4A4C53CC6 /* BlockEngine.swift */; };
+		BD4093B24E28C24709B2DCCD /* FocusSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C5EC3841AC623DE45C9A533 /* FocusSession.swift */; };
+		C833AF06B91601706178635C /* AddScheduleWindowSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = E730677F2C41DAB407489F8B /* AddScheduleWindowSheet.swift */; };
+		D0C058D51BE051EDDB549301 /* DefaultBlockLists.json in Resources */ = {isa = PBXBuildFile; fileRef = FDC6D1CCD6E3E75716506BF3 /* DefaultBlockLists.json */; };
+		E8E56CBD21343EA714B6486A /* ScheduleWindow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9861DCBDBEBCF35E87EA176C /* ScheduleWindow.swift */; };
+		EBCCF718ACFD0AC756FDBD16 /* PasswordService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71699BFAEC1C6EFCE1607BD2 /* PasswordService.swift */; };
+		EE9C075B76AB632BA1D4192F /* HostsFileManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = C145AFDA1FA32410D452FEA7 /* HostsFileManager.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		27D8FA3F057774AFCE5965A8 /* AppSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSettings.swift; sourceTree = "<group>"; };
+		526F57089838B5F1AC6227B7 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		6BBF10F8080FEEB4A4C53CC6 /* BlockEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlockEngine.swift; sourceTree = "<group>"; };
+		6C5EC3841AC623DE45C9A533 /* FocusSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusSession.swift; sourceTree = "<group>"; };
+		6F1E73E9A49EC2B8FB5C8455 /* LoginItemManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginItemManager.swift; sourceTree = "<group>"; };
+		71699BFAEC1C6EFCE1607BD2 /* PasswordService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PasswordService.swift; sourceTree = "<group>"; };
+		9861DCBDBEBCF35E87EA176C /* ScheduleWindow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScheduleWindow.swift; sourceTree = "<group>"; };
+		A28EF05FDDF1DABE07B2503D /* MenuBarPopoverView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarPopoverView.swift; sourceTree = "<group>"; };
+		BB7763A9D46CC4A1743208E0 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		BE42FA4623A473BF423A2E2B /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		C145AFDA1FA32410D452FEA7 /* HostsFileManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HostsFileManager.swift; sourceTree = "<group>"; };
+		D3427B0DA6E250744EA7D740 /* BlockList.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlockList.swift; sourceTree = "<group>"; };
+		E1E0D13536CF4671768D29CB /* SteelFocusApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SteelFocusApp.swift; sourceTree = "<group>"; };
+		E5EC9FD6641BB8D736C118CB /* SteelFocus.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SteelFocus.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E730677F2C41DAB407489F8B /* AddScheduleWindowSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddScheduleWindowSheet.swift; sourceTree = "<group>"; };
+		FDC6D1CCD6E3E75716506BF3 /* DefaultBlockLists.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = DefaultBlockLists.json; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		054CFD58FB231F911AFE39F0 = {
+			isa = PBXGroup;
+			children = (
+				F4A8AFBD79E67DD02CCC097B /* SteelFocus */,
+				520C8A15A37EB31A4A2718C1 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		07EE4B1C0C27863AD6895867 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				FDC6D1CCD6E3E75716506BF3 /* DefaultBlockLists.json */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		157869287E7C5D1A1566304E /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				E730677F2C41DAB407489F8B /* AddScheduleWindowSheet.swift */,
+				A28EF05FDDF1DABE07B2503D /* MenuBarPopoverView.swift */,
+				BE42FA4623A473BF423A2E2B /* OnboardingView.swift */,
+				BB7763A9D46CC4A1743208E0 /* SettingsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		37DD2FEC7C43CD04968184CB /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				27D8FA3F057774AFCE5965A8 /* AppSettings.swift */,
+				D3427B0DA6E250744EA7D740 /* BlockList.swift */,
+				6C5EC3841AC623DE45C9A533 /* FocusSession.swift */,
+				9861DCBDBEBCF35E87EA176C /* ScheduleWindow.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		520C8A15A37EB31A4A2718C1 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E5EC9FD6641BB8D736C118CB /* SteelFocus.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F11B57CABF384F605F6656E6 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				6BBF10F8080FEEB4A4C53CC6 /* BlockEngine.swift */,
+				C145AFDA1FA32410D452FEA7 /* HostsFileManager.swift */,
+				6F1E73E9A49EC2B8FB5C8455 /* LoginItemManager.swift */,
+				71699BFAEC1C6EFCE1607BD2 /* PasswordService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		F4A8AFBD79E67DD02CCC097B /* SteelFocus */ = {
+			isa = PBXGroup;
+			children = (
+				526F57089838B5F1AC6227B7 /* Assets.xcassets */,
+				E1E0D13536CF4671768D29CB /* SteelFocusApp.swift */,
+				37DD2FEC7C43CD04968184CB /* Models */,
+				07EE4B1C0C27863AD6895867 /* Resources */,
+				F11B57CABF384F605F6656E6 /* Services */,
+				157869287E7C5D1A1566304E /* Views */,
+			);
+			path = SteelFocus;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D1908AEA842727FB30635B60 /* SteelFocus */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2E3F37F9614D00DC7A76DF37 /* Build configuration list for PBXNativeTarget "SteelFocus" */;
+			buildPhases = (
+				601EC62D0B800794B7CBFD60 /* Sources */,
+				B4D05FC36BC2DFE85CD01DE6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SteelFocus;
+			packageProductDependencies = (
+			);
+			productName = SteelFocus;
+			productReference = E5EC9FD6641BB8D736C118CB /* SteelFocus.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		8006980F3FC1A4EB098F8465 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					D1908AEA842727FB30635B60 = {
+						ProvisioningStyle = Manual;
+					};
+				};
+			};
+			buildConfigurationList = 03D13DF1A96B41C1DC4828C0 /* Build configuration list for PBXProject "SteelFocus" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 054CFD58FB231F911AFE39F0;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 520C8A15A37EB31A4A2718C1 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D1908AEA842727FB30635B60 /* SteelFocus */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B4D05FC36BC2DFE85CD01DE6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				365FCD8DA43DAAC6499D6BDC /* Assets.xcassets in Resources */,
+				D0C058D51BE051EDDB549301 /* DefaultBlockLists.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		601EC62D0B800794B7CBFD60 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C833AF06B91601706178635C /* AddScheduleWindowSheet.swift in Sources */,
+				56AF4920F72A3F7488F57CE1 /* AppSettings.swift in Sources */,
+				BCD3C7828A1CF44EACBAAA6D /* BlockEngine.swift in Sources */,
+				10AEF3DBEA51941BAD975E4B /* BlockList.swift in Sources */,
+				BD4093B24E28C24709B2DCCD /* FocusSession.swift in Sources */,
+				EE9C075B76AB632BA1D4192F /* HostsFileManager.swift in Sources */,
+				2777ECF5E28A30CBCC5A50E1 /* LoginItemManager.swift in Sources */,
+				53BB48CBC83170148FF1575C /* MenuBarPopoverView.swift in Sources */,
+				360796C9DCF17D342F0E7B34 /* OnboardingView.swift in Sources */,
+				EBCCF718ACFD0AC756FDBD16 /* PasswordService.swift in Sources */,
+				E8E56CBD21343EA714B6486A /* ScheduleWindow.swift in Sources */,
+				A4F7A61E61DB80234D010D4E /* SettingsView.swift in Sources */,
+				A2A5470D93D25E5D41EB5DDA /* SteelFocusApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		00609E55E2820731D3D0FA66 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSET_CATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
+				CODE_SIGN_ENTITLEMENTS = "";
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = SteelFocus/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/../Frameworks";
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		2F613A1E40CB973DE99AA71E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGNING_ALLOWED = YES;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_ENTITLEMENTS = "";
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_HARDENED_RUNTIME = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_FILE = SteelFocus/Info.plist;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.steelfocus.app;
+				PRODUCT_NAME = SteelFocus;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		30207168180BA8C45AB466F0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSET_CATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
+				CODE_SIGN_ENTITLEMENTS = "";
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = SteelFocus/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/../Frameworks";
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		F4D6EBD1BF04F6CB256D5859 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGNING_ALLOWED = YES;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_ENTITLEMENTS = "";
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_HARDENED_RUNTIME = NO;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_FILE = SteelFocus/Info.plist;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.steelfocus.app;
+				PRODUCT_NAME = SteelFocus;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		03D13DF1A96B41C1DC4828C0 /* Build configuration list for PBXProject "SteelFocus" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2F613A1E40CB973DE99AA71E /* Debug */,
+				F4D6EBD1BF04F6CB256D5859 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		2E3F37F9614D00DC7A76DF37 /* Build configuration list for PBXNativeTarget "SteelFocus" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				30207168180BA8C45AB466F0 /* Debug */,
+				00609E55E2820731D3D0FA66 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 8006980F3FC1A4EB098F8465 /* Project object */;
+}
