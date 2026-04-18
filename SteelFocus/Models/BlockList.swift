@@ -85,6 +85,14 @@ class BlockListStore: ObservableObject {
     func removeCustomDomain(_ domain: String) {
         settings.customDomains.removeAll { $0 == domain }
         saveSettings()
+        // Immediately sync /etc/hosts so the domain is unblocked right now.
+        // If blocking is active, rewrite with the updated list.
+        // If blocking is off, ensure the hosts file has no stale SteelFocus entries.
+        if AppSettings.shared.isBlockingEnabled {
+            BlockEngine.shared.refreshIfActive()
+        } else {
+            _ = HostsFileManager.shared.removeBlocking()
+        }
     }
 
     // All domains to block (enabled categories + custom)

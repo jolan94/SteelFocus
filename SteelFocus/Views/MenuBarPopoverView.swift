@@ -14,6 +14,7 @@ struct MenuBarPopoverView: View {
     @State private var unlockPassword = ""
     @State private var unlockMessage = ""
     @State private var showUnlockResult = false
+    @State private var newCustomURL = ""
 
     var body: some View {
         ZStack {
@@ -45,13 +46,16 @@ struct MenuBarPopoverView: View {
                         // Category toggles
                         categorySection
 
+                        // Custom URL blocking
+                        customURLSection
+
                         Spacer(minLength: 8)
                     }
                     .padding(16)
                 }
             }
         }
-        .frame(width: 320, height: 540)
+        .frame(width: 320, height: 600)
         .sheet(isPresented: $showSettings) {
             SettingsView()
                 .environmentObject(appSettings)
@@ -351,6 +355,88 @@ struct MenuBarPopoverView: View {
                     .environmentObject(blockEngine)
             }
         }
+    }
+
+    // MARK: - Custom URL Section
+
+    private var customURLSection: some View {
+        VStack(alignment: .leading, spacing: 10) {
+            Text("Custom URLs")
+                .font(.system(size: 12, weight: .semibold))
+                .foregroundColor(.white.opacity(0.5))
+                .padding(.horizontal, 2)
+
+            // Add URL input row
+            HStack(spacing: 8) {
+                TextField("e.g. reddit.com", text: $newCustomURL)
+                    .textFieldStyle(.plain)
+                    .font(.system(size: 12))
+                    .foregroundColor(.white)
+                    .padding(.horizontal, 10)
+                    .padding(.vertical, 7)
+                    .background(.white.opacity(0.07))
+                    .cornerRadius(8)
+                    .overlay(RoundedRectangle(cornerRadius: 8).stroke(.white.opacity(0.1)))
+                    .onSubmit { addCustomURL() }
+
+                Button(action: addCustomURL) {
+                    Image(systemName: "plus")
+                        .font(.system(size: 13, weight: .bold))
+                        .foregroundColor(.black)
+                        .frame(width: 28, height: 28)
+                        .background(Color.cyan)
+                        .cornerRadius(7)
+                }
+                .buttonStyle(.plain)
+                .disabled(newCustomURL.trimmingCharacters(in: .whitespaces).isEmpty)
+            }
+
+            // List of added custom domains
+            if !blockListStore.settings.customDomains.isEmpty {
+                VStack(spacing: 6) {
+                    ForEach(blockListStore.settings.customDomains, id: \.self) { domain in
+                        HStack(spacing: 10) {
+                            Image(systemName: "link")
+                                .font(.system(size: 11))
+                                .foregroundColor(.orange.opacity(0.8))
+
+                            Text(domain)
+                                .font(.system(size: 12, weight: .medium))
+                                .foregroundColor(.white.opacity(0.85))
+                                .lineLimit(1)
+
+                            Spacer()
+
+                            Button(action: {
+                                blockListStore.removeCustomDomain(domain)
+                                blockEngine.refreshIfActive()
+                            }) {
+                                Image(systemName: "xmark")
+                                    .font(.system(size: 9, weight: .bold))
+                                    .foregroundColor(.white.opacity(0.5))
+                                    .frame(width: 18, height: 18)
+                                    .background(.white.opacity(0.08))
+                                    .cornerRadius(5)
+                            }
+                            .buttonStyle(.plain)
+                        }
+                        .padding(.horizontal, 10)
+                        .padding(.vertical, 7)
+                        .background(.white.opacity(0.04))
+                        .cornerRadius(8)
+                        .overlay(RoundedRectangle(cornerRadius: 8).stroke(.orange.opacity(0.15)))
+                    }
+                }
+            }
+        }
+    }
+
+    private func addCustomURL() {
+        let trimmed = newCustomURL.trimmingCharacters(in: .whitespaces)
+        guard !trimmed.isEmpty else { return }
+        blockListStore.addCustomDomain(trimmed)
+        blockEngine.refreshIfActive()
+        newCustomURL = ""
     }
 }
 

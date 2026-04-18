@@ -34,6 +34,14 @@ class AppDelegate: NSObject, NSApplicationDelegate {
         // Hide Dock icon
         NSApp.setActivationPolicy(.accessory)
 
+        // Safety cleanup: /etc/hosts is a system file that survives app
+        // uninstallation. If blocking is not supposed to be active, always
+        // scrub any leftover SteelFocus entries so previously blocked sites
+        // are immediately reachable.
+        if !appSettings.isBlockingEnabled {
+            _ = HostsFileManager.shared.removeBlocking()
+        }
+
         // Setup popover
         setupPopover()
 
